@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ck1cxsito4gfq"]
+
+[ext_resource type="Script" uid="uid://4h7svpcpxgq3" path="res://Main.cs" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://gg7yxbmgp3np" path="res://Sunflower.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1761964948 node_paths=PackedStringArray("_counterLabel")]
+script = ExtResource("1_ig7tw")
+SunflowerTemplate = ExtResource("2_0xm2m")
+_counterLabel = NodePath("CanvasLayer/SunCounter")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1876387415]
+scale = Vector2(3, 3)
+transform = Transform2D(3, 0, 0, 3, 0, 0)
+
+[node name="SunCounter" type="Label" parent="CanvasLayer" unique_id=1145097177]
+offset_right = 183.0
+offset_bottom = 176.0
+
+[node name="SunflowerCard" type="Button" parent="CanvasLayer" unique_id=1466230204]
+offset_left = 2.6666667
+offset_top = 182.33334
+offset_right = 112.666664
+offset_bottom = 213.33334
+text = "Sunflower:50"

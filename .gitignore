@@ -1,0 +1,6 @@
+.godot/
+.vs/
+.vscode/
+bin/
+obj/
+*.csproj.lscache

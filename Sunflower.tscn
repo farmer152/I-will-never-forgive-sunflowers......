@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://gg7yxbmgp3np"]
+
+[ext_resource type="Script" uid="uid://cwcr4k06d6i7h" path="res://Sunflower.cs" id="1_7qgj5"]
+[ext_resource type="PackedScene" uid="uid://blhrskhi3tyv3" path="res://Sun.tscn" id="2_cubt2"]
+[ext_resource type="Texture2D" uid="uid://cmfsgorqih8m0" path="res://Assets/pngsucai_1218720_54307f.png" id="2_mov2f"]
+
+[node name="Sunflower" type="Node2D" unique_id=464533349]
+script = ExtResource("1_7qgj5")
+SunTemplate = ExtResource("2_cubt2")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=556322454]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_mov2f")

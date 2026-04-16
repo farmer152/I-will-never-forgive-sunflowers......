@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://blhrskhi3tyv3"]
+
+[ext_resource type="Texture2D" uid="uid://ckb8uvn1pjjae" path="res://Assets/Sun.png" id="1_1y2s6"]
+[ext_resource type="Script" uid="uid://lsgmuudwu3j8" path="res://Sun.cs" id="1_y3bnj"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8y3g4"]
+radius = 40.0
+
+[node name="Sun" type="Area2D" unique_id=801797020]
+script = ExtResource("1_y3bnj")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1026967295]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_1y2s6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=997427819]
+shape = SubResource("CircleShape2D_8y3g4")
