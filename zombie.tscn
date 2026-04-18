@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bnwjscuos8rek"]
+
+[ext_resource type="Script" uid="uid://b2gcs7g734t2r" path="res://Scripts/Zombie.cs" id="1_roy8y"]
+[ext_resource type="Texture2D" uid="uid://dreejk8ihefid" path="res://Assets/0.png" id="1_uiaus"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_roy8y"]
+size = Vector2(151.42862, 288.57153)
+
+[node name="Zombie" type="Area2D" unique_id=1232960064 node_paths=PackedStringArray("_ray", "_timer")]
+position = Vector2(2.9999998, -2.9999998)
+scale = Vector2(0.4, 0.4)
+collision_layer = 2
+script = ExtResource("1_roy8y")
+Health = 40
+_ray = NodePath("RayCast2D")
+_timer = NodePath("AttackTimer")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1231919259]
+texture = ExtResource("1_uiaus")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=904498655]
+position = Vector2(0, -2.857143)
+scale = Vector2(0.99999934, 0.99999934)
+shape = SubResource("RectangleShape2D_roy8y")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1566768362]
+target_position = Vector2(-30, 0)
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=388594726]

@@ -2,7 +2,8 @@ using Godot;
 using System;
 
 public partial class Sunflower : Plant
-{   [Export]
+{
+    [Export]
     public PackedScene SunTemplate;
 
     [Export]
@@ -14,7 +15,7 @@ public partial class Sunflower : Plant
     {
         _timer += (float)delta;
 
-        if(_timer >= ProductionInterval)
+        if (_timer >= ProductionInterval)
         {
             ProduceSun();
             _timer = 0.0f;
@@ -22,13 +23,14 @@ public partial class Sunflower : Plant
         }
     }
     private void ProduceSun()
-    {   if (SunTemplate == null)
+    {
+        if (SunTemplate == null)
         {
             GD.PrintErr("错误！");
             return;
         }
         Node2D newSun = SunTemplate.Instantiate<Node2D>();
-        newSun.Position = this.Position + new Vector2(40,0);
+        newSun.Position = this.Position + new Vector2(40, 0);
         GetParent().AddChild(newSun);
     }
 }
